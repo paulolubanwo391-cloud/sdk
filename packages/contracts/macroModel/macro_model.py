@@ -622,6 +622,8 @@ trove_histogram('Rational_inattention')
 trove_histogram('CR_current')
 
 import matplotlib.pyplot as plt
+import utils.transport
+import utils.session
 plt.plot(troves["Ether_Quantity"])
 plt.show()
 

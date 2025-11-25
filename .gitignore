@@ -13,7 +13,6 @@ node_modules
 /packages/*/temp
 
 /temp
-.env
 .eslintcache
 
 # Don't track NPM lockfile (we use Yarn)
@@ -33,3 +32,8 @@ ngrok.config.yml
 !/.yarn/releases
 !/.yarn/sdks
 !/.yarn/versions
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
